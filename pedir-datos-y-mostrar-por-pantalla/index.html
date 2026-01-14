@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedir Datos</title>
+</head>
+<body>
+    
+<form>
+    <label for="nombre">nombre</label><br>
+    <input type="text" id="nombre" name="nombre"><br>
+    
+    <label for="apellido">apellido</label><br>
+    <input type="text" id="apellido" name="apellido"><br>
+
+    <label for="telefono">telefono</label><br>
+    <input type="tel" id="telefono" name="telefono"><br>
+
+    <label for="edad">edad</label><br>
+    <input type="number" id="edad" name="edad"><br> 
+
+    <button type="button" onclick="MostrarDatos()">MostrarDatos</button>
+    
+</form>
+
+<div id="resultado"></div>
+
+<script>
+    function MostrarDatos()
+    {
+        let nombre = document.getElementById('nombre').value;
+        let apellido = document.getElementById('apellido').value;
+        let telefono = document.getElementById('telefono').value;
+        let edad = document.getElementById('edad').value;
+        
+
+        let mensaje = `
+        <h3> Datos Ingresados: </h3>
+        <p> Nombre completo: ${nombre} ${apellido}</p>
+        <p> telefono: ${telefono} </p>
+        <p> edad: ${edad} </p>
+        `
+document.getElementById('resultado').innerHTML = mensaje;
+    }
+</script>
+
+</body>
+</html>
